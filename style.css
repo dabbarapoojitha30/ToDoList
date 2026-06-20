@@ -1,0 +1,110 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:'Poppins',sans-serif;
+    box-sizing:border-box;
+}
+.container{
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(rgb(21, 67, 90));
+    padding:10px;
+}
+.todo-app{
+    width:100%;
+    max-width:540px;
+    background:#fff;
+    margin:100px auto 20px;
+    padding:40px 30px 70px;
+    border-radius:8px;
+
+}
+.todo-app h2{
+    color:rgb(37, 63, 84);
+    display:flex;
+    align-items: center;
+    margin-bottom: 20px;
+
+}
+.row{
+    display:flex;
+    align-items:center;
+    padding-left:10px;
+    margin-bottom:30px;
+    border-radius: 10px;
+
+}
+input{
+    flex:1;
+    padding:20px 20px ;
+    font-weight:20px;
+    font-size:larger;
+    border-radius: 8px;
+    
+}
+button{
+    background:rgb(211, 215, 218);
+    color:#fdf5f5;
+    padding:20px 20px;
+    border-radius: 6px;
+
+
+}
+button:hover{
+    background:rgb(64, 138, 158) ;
+}
+ul li{
+    list-style:none;
+    font-size:large;
+    padding:12px 8px 12px 50px;
+    user-select:none;
+    cursor:pointer;
+    position:relative;
+
+
+}
+ul li::before{
+    content:'';
+    position:absolute;
+    height:28px;
+    width:28px;
+    border: 2px solid #408a9e;
+    border-radius:50%;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+ul li.checked{
+    color:#555;
+    text-decoration:line-through;
+}
+ul li.checked::before{
+    content:'✓';
+    color:white;
+    background: #408a9e;
+    border: 2px solid #408a9e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+ul li span{
+    position:absolute;
+    top:5px;
+    width:40px;
+    height:40px;
+    line-height:40px;
+    text-align:center;
+    cursor:pointer;
+}
+ul li span:hover{
+background-color: #ededed;
+}
+ul li .edit{
+    right:45px;
+}
+
+ul li .delete{
+    right:0;
+}
